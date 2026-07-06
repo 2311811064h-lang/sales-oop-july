@@ -1,0 +1,23 @@
+/* Login */
+.login-title{
+    color: #0a6cff;
+    font-weight: bold;
+}
+
+/* Registration */
+.register-title{
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Product List */
+.product-title{
+    color: #0dc5fd;
+    font-weight: bold;
+}
+
+/* Edit Product */
+.edit-title{
+    color: #ffc107;
+    font-weight: bold;
+}
